@@ -2,6 +2,7 @@
 
 from deepagents.backends.composite import CompositeBackend
 from deepagents.backends.context_hub import ContextHubBackend
+from deepagents.backends.elasticsearch import ElasticsearchBackend
 from deepagents.backends.filesystem import FilesystemBackend
 from deepagents.backends.langsmith import LangSmithSandbox
 from deepagents.backends.local_shell import DEFAULT_EXECUTE_TIMEOUT, LocalShellBackend
@@ -19,6 +20,7 @@ __all__ = [
     "BackendProtocol",
     "CompositeBackend",
     "ContextHubBackend",
+    "ElasticsearchBackend",
     "FilesystemBackend",
     "LangSmithSandbox",
     "LocalShellBackend",
